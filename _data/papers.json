@@ -1,17 +1,26 @@
 {
-    "2026": [
-      {
+    "2027": [
+        {
             "idx": "C62",
             "title": "MIEX: A Scalable and High-Performance Execution Framework for Blockchain Systems under Mixed Workloads",
             "authors": "Haibo Tang, Enping Wu, Cunyang Liu, Yunbo Yang, Hao Duan, Xin Xia, <b>Lingfeng Bao</b>",
-            "venue": "53rd International Conference on Very Large Data Bases (VLDB)",
+            "venue": "53rd International Conference on Very Large Data Bases (VLDB 2027)",
             "status": "Accepted"
       }, 
       {
             "idx": "C61",
             "title": "State-Induced Approximate Metamorphic Testing for Detecting Logical Bugs in DBMSs",
             "authors": "Li Lin, Yaorui Fei, <b>Lingfeng Bao</b>, Rongxin Wu, Dongxiang Zhang",
-            "venue": "43rd IEEE International Conference on Data Engineering (ICDE)",
+            "venue": "43rd IEEE International Conference on Data Engineering (ICDE 20027)",
+            "status": "Accepted"
+      }
+    ],
+    "2026": [
+      {
+            "idx": "J27",
+            "title": "The Path Tells, the Context Decides: LLM-Guided Rug Pull Detection via Permission-to-Asset Paths",
+            "authors": "Jie Cai, Shengye Hua, <b>Lingfeng Bao</b>, Xiaobing SUn",
+            "venue": "IEEE Transactions on Software Engineering (TSE)",
             "status": "Accepted"
       }, 
       {
