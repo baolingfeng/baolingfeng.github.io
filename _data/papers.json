@@ -1,21 +1,51 @@
 {
     "2027": [
-        {
-            "idx": "C62",
+      {
+            "idx": "C65",
+            "title": "VULNSEER: Layer-Wise Exploit State Re-expression for Vulnerable-Dependency Exploit Payload Synthesis",
+            "authors": "likai Ye, Jiamou Sun, Tingting Bi, Zhenchang Xing, <b>Lingfeng Bao</b>, Xiaoxue Ren",
+            "venue": "International Conference on Software Engineering (ICSE 2027)",
+            "status": "Accepted"
+      },
+      {
+            "idx": "C64",
+            "title": "Search2Skill: Skill Distillation Beyond Knowledge Boundaries Via Rubric-Based Reinforcement Learning",
+            "authors": "Muyang Ye, Tian Lan, Feihu Jiang, Yongshi Ye, Wuyunsiqin, Bin Zhu, Qianghuai Jia, Zhao Xu, Weihua Luo, Ye Wang, Jinyang Zhang, Longyue Wang, <b>Lingfeng Bao</b>",
+            "venue": "The Forty-First AAAI Conference on Artificial Intelligence (AAAI 2027)",
+            "status": "Accepted"
+      },
+      {
+            "idx": "C63",
             "title": "MIEX: A Scalable and High-Performance Execution Framework for Blockchain Systems under Mixed Workloads",
             "authors": "Haibo Tang, Enping Wu, Cunyang Liu, Yunbo Yang, Hao Duan, Xin Xia, <b>Lingfeng Bao</b>",
             "venue": "53rd International Conference on Very Large Data Bases (VLDB 2027)",
-            "status": "Accepted"
+            "status": "Accepted",
+            "pdf": "papers/VLDB_MIEX.pdf"
       }, 
       {
-            "idx": "C61",
+            "idx": "C62",
             "title": "State-Induced Approximate Metamorphic Testing for Detecting Logical Bugs in DBMSs",
             "authors": "Li Lin, Yaorui Fei, <b>Lingfeng Bao</b>, Rongxin Wu, Dongxiang Zhang",
-            "venue": "43rd IEEE International Conference on Data Engineering (ICDE 20027)",
+            "venue": "43rd IEEE International Conference on Data Engineering (ICDE 2027)",
             "status": "Accepted"
       }
     ],
     "2026": [
+      {
+            "idx": "J28",
+            "title": "What Makes a Good Model Card?",
+            "authors": "Haochen Lu, Junxiao Han, Yujie Huang, Jiakun Liu, <b>Lingfeng Bao</b>, Song Han, David Lo, Shuiguang Deng",
+            "venue": "Journal of Software: Evolution and Process",
+            "status": "Accepted"
+      },
+      {
+            "idx": "C61",
+            "title": "An Exploratory Study of Library Migration in Rust",
+            "authors": "Muyang Ye, Jiaqi Wu, Zhongxin Liu, Jiakun Liu, <b>Lingfeng Bao</b>",
+            "venue": "2026 IEEE International Conference on Source Code Analysis & Manipulation (SCAM)",
+            "status": "Published",
+            "pdf": "papers/SCAM_Rust.pdf"
+      },
       {
             "idx": "J27",
             "title": "The Path Tells, the Context Decides: LLM-Guided Rug Pull Detection via Permission-to-Asset Paths",
